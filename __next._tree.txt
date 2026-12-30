@@ -1,0 +1,13 @@
+:HL["/_next/static/chunks/ca4d239ebe44ec04.css","style"]
+:HL["/_next/static/media/797e433ab948586e-s.p.29207c2f.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/caa3a2e1cccd8315-s.p.3b6cae6d.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/logos/lincoln.png","image"]
+:HL["/logos/ciirc.jpg","image"]
+:HL["/logos/unitn.png","image"]
+:HL["/logos/datapizza.png","image"]
+:HL["/projects/robobar.jpg","image"]
+:HL["/projects/askfix.jpg","image"]
+:HL["/projects/smartchess.jpg","image"]
+:HL["/projects/clip.jpg","image"]
+:HL["/logos/hit.png","image"]
+0:{"buildId":"GYKs4VQHLY6vVnZwUBeqd","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}

@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+/_next/** -text -diff linguist-generated
+*.txt -text
